@@ -1,0 +1,10 @@
+Django==3.2.25
+chatterbot==1.2.8
+chatterbot-corpus==1.2.0
+SQLAlchemy==2.0.36
+nltk==3.8.1
+pint==0.22
+PyYAML==3.13
+mathparse==0.2.4
+python-dateutil==2.9.0.post0
+pymongo==3.13.0

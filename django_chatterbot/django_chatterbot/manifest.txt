@@ -1,0 +1,19 @@
+Project: Simple Q&A Chatbot with Django and ChatterBot
+Student: Haeri Kyoung
+Course: MSCS-633 – Advanced Artificial Intelligence
+Python Version: 3.10
+Dependencies:
+  Django==3.2.25
+  chatterbot==1.2.8
+  chatterbot-corpus==1.2.0
+  SQLAlchemy==2.0.36
+  nltk==3.8.1
+  pint==0.22
+  PyYAML==3.13
+  mathparse==0.2.4
+  python-dateutil==2.9.0.post0
+  pymongo==3.13.0
+Description:
+  A simple terminal-based chatbot built with Django and ChatterBot.
+  The bot responds to greetings, math/time queries, and course-specific Q&A.
+
